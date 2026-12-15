@@ -1,0 +1,84 @@
+{
+  "buku": [
+    {
+      "id": 1,
+      "judul": "Laskar Pelangi",
+      "penulis": "Andrea Hirata",
+      "kategori": "Novel",
+      "tahun": 2005,
+      "rating": 4.8,
+      "deskripsi": "Kisah sepuluh anak Belitung yang berjuang mendapatkan pendidikan di tengah keterbatasan ekonomi. Sebuah novel inspiratif tentang persahabatan, mimpi, dan semangat pantang menyerah.",
+      "gambar": "img/laskar-pelangi.jpg"
+    },
+    {
+      "id": 2,
+      "judul": "Bumi Manusia",
+      "penulis": "Pramoedya Ananta Toer",
+      "kategori": "Novel",
+      "tahun": 1980,
+      "rating": 4.9,
+      "deskripsi": "Perjalanan Minke, pemuda terpelajar di era kolonial Hindia Belanda, menghadapi pergolakan identitas, cinta, dan ketidakadilan sosial. Jilid pertama Tetralogi Buru yang legendaris.",
+      "gambar": "img/bumi-manusia.jpg"
+    },
+    {
+      "id": 3,
+      "judul": "Filosofi Teras",
+      "penulis": "Henry Manampiring",
+      "kategori": "Non-Fiksi",
+      "tahun": 2018,
+      "rating": 4.7,
+      "deskripsi": "Pengantar Stoisisme—filsafat kuno Yunani-Romawi—untuk menghadapi tekanan hidup modern. Ditulis dengan gaya ringan, praktis, dan mudah dipahami pembaca awam.",
+      "gambar": "img/filosofi-teras.jpg"
+    },
+    {
+      "id": 4,
+      "judul": "Atomic Habits",
+      "penulis": "James Clear",
+      "kategori": "Pengembangan Diri",
+      "tahun": 2018,
+      "rating": 4.8,
+      "deskripsi": "Panduan membangun kebiasaan kecil yang berdampak besar. Menjelaskan sistem pembentukan kebiasaan lewat empat hukum: isyarat, keinginan, respons, dan ganjaran.",
+      "gambar": "img/atomic-habits.jpg"
+    },
+    {
+      "id": 5,
+      "judul": "Laut Bercerita",
+      "penulis": "Leila S. Chudori",
+      "kategori": "Novel",
+      "tahun": 2017,
+      "rating": 4.9,
+      "deskripsi": "Kisah Biru Laut dan kawan-kawan aktivis 1998 yang diculik dan hilang. Sebuah novel yang menyentuh tentang kehilangan, keberanian, dan ingatan kolektif bangsa.",
+      "gambar": "img/laut-bercerita.jpg"
+    },
+    {
+      "id": 6,
+      "judul": "Cantik Itu Luka",
+      "penulis": "Eka Kurniawan",
+      "kategori": "Novel",
+      "tahun": 2002,
+      "rating": 4.6,
+      "deskripsi": "Saga keluarga Dewi Ayu yang bangkit dari kubur setelah dua puluh satu tahun mati. Novel realisme magis yang menggabungkan sejarah, mitos, tragedi, dan humor kelam.",
+      "gambar": "img/cantik-itu-luka.jpg"
+    },
+    {
+      "id": 7,
+      "judul": "Sapiens: Riwayat Singkat Umat Manusia",
+      "penulis": "Yuval Noah Harari",
+      "kategori": "Sejarah",
+      "tahun": 2011,
+      "rating": 4.8,
+      "deskripsi": "Menelusuri sejarah Homo sapiens dari revolusi kognitif, revolusi pertanian, hingga revolusi sains. Membahas bagaimana mitos bersama membentuk peradaban manusia.",
+      "gambar": "img/sapiens.jpg"
+    },
+    {
+      "id": 8,
+      "judul": "The 7 Habits of Highly Effective People",
+      "penulis": "Stephen R. Covey",
+      "kategori": "Pengembangan Diri",
+      "tahun": 1989,
+      "rating": 4.7,
+      "deskripsi": "Tujuh kebiasaan yang membedakan orang efektif: dari proaktif, memulai dari akhir, mendahulukan prioritas, hingga sinergi. Klasik dalam literatur kepemimpinan pribadi.",
+      "gambar": "img/7-habits.jpg"
+    }
+  ]
+}
