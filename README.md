@@ -35,7 +35,7 @@ bookreview/
 
 
 ## Link
-- 🌐 Demo: https://username.github.io/bookreview/
+- 🌐 Demo:  https://muhrijinkhoirul-eng.github.io/bookreview/
 - 🎥 Video Tutorial: https://youtu.be/xxxxx (Unlisted)
 
 ## Screenshot
