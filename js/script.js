@@ -1,7 +1,3 @@
-/* =========================================================
-   BookReview — script.js
-   Page dispatcher untuk multi-page
-   ========================================================= */
 
 const STORAGE_KEY = 'bookreview_ulasan_v1';
 

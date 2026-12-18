@@ -36,7 +36,7 @@ bookreview/
 
 ## Link
 - 🌐 Demo:  https://muhrijinkhoirul-eng.github.io/bookreview/
-- 🎥 Video Tutorial: https://youtu.be/xxxxx (Unlisted)
+- 🎥 Video Tutorial: https://drive.google.com/drive/folders/1YRs-O_DY1-6GhTnJVMv50l_Dd3YhTlwU?usp=sharing
 
 ## Screenshot
 ![Halaman Utama](screenshot/home.png)
